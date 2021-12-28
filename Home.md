@@ -8,7 +8,7 @@ Welcome to the bingxie wiki!
 3. 选择左下方的“本地安装”，找到插件压缩包
 
 ## 插件压缩包内容
-
+![插件压缩包内容](https://github.com/dbgee/bingxie/blob/master/images/plugin_dir.png)
 
 ### plugin.config 配置文件内容
 
