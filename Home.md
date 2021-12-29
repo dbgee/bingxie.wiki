@@ -1,11 +1,13 @@
 Welcome to the bingxie wiki!
 
 
-## 插件功能使用
+## 插件安装
 > 本地安装
 1. 打开一个shell
 2. 进入“扩展功能”
-3. 选择左下方的“本地安装”，找到插件压缩包
+3. 选择左下方的“本地安装”，找到插件压缩包进行安装
+> 在线安装
+暂不支持
 
 ## 插件压缩包内容
 ![插件压缩包内容](https://github.com/dbgee/bingxie/blob/master/images/plugin_dir.png)
