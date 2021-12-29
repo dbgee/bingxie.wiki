@@ -14,7 +14,7 @@ Welcome to the bingxie wiki!
 
 ```
 # 插件编写说明
-# 必须包含namd、version、entryFIle 字段，icon 建议包含，否则插件展示很难看
+# 必须包含以下字段，字段值可根据情况更改
 name=demo_scan
 version=v1.0
 entryFile=index.html
